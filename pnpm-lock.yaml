@@ -194,7 +194,7 @@ importers:
     devDependencies:
       '@astrojs/alpinejs':
         specifier: 1.0.0
-        version: 1.0.0(@types/alpinejs@3.17.0)(alpinejs@3.17.5)
+        version: 1.0.0(@types/alpinejs@3.17.0)(alpinejs@3.17.6)
       '@tailwindcss/typography':
         specifier: 0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -205,8 +205,8 @@ importers:
         specifier: 3.17.0
         version: 3.17.0
       alpinejs:
-        specifier: 3.17.5
-        version: 3.17.5
+        specifier: 3.17.6
+        version: 3.17.6
       astro:
         specifier: 7.4.13
         version: 7.4.13(jiti@2.7.0)(yaml@2.9.1)
@@ -1145,8 +1145,8 @@ packages:
   '@vue/shared@3.5.46':
     resolution: {integrity: sha512-P1WePbdzHrcIciWtmY2Im9EFhdakd3rZxYqvalOa3SfoxtF35Q8Uhmj1tKn6bWP4utcOpN8ao6BoJUItq0Uf+g==}
 
-  alpinejs@3.17.5:
-    resolution: {integrity: sha512-XewMqRC6zjy8iaUPn86dxjvooAsNai3hUtQbdn0A5H2w7Jt10xHGZ1SczN5+Dvp3UKkuSEt9moy/UaUWOwKdnQ==}
+  alpinejs@3.17.6:
+    resolution: {integrity: sha512-cUjW/G/rjIUy9o/XKnwHFOeQ3+k00p4gs+coaKMxA68Zhs3ZNpMsjTANA0ibsY3hP+9ZnvGVumQzsO1SUQeTRA==}
 
   am-i-vibing@0.5.0:
     resolution: {integrity: sha512-KLcsDhqf1XRrJmJr+9I/C0EX2K+sGrAGZFgkmd84c8TJO9zJBu+/kFInjazu1KfJWFhWDKdRWkpBzEs7s35DVA==}
@@ -1914,10 +1914,10 @@ snapshots:
       package-manager-detector: 1.9.0
       tinyexec: 1.4.0
 
-  '@astrojs/alpinejs@1.0.0(@types/alpinejs@3.17.0)(alpinejs@3.17.5)':
+  '@astrojs/alpinejs@1.0.0(@types/alpinejs@3.17.0)(alpinejs@3.17.6)':
     dependencies:
       '@types/alpinejs': 3.17.0
-      alpinejs: 3.17.5
+      alpinejs: 3.17.6
 
   '@astrojs/compiler-binding-android-arm64@0.5.3':
     optional: true
@@ -2627,7 +2627,7 @@ snapshots:
 
   '@vue/shared@3.5.46': {}
 
-  alpinejs@3.17.5:
+  alpinejs@3.17.6:
     dependencies:
       '@vue/reactivity': 3.5.46
 
