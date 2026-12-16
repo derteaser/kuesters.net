@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@iconify-json/bi": "1.2.7",
-    "@iconify-json/simple-icons": "1.2.106"
+    "@iconify-json/simple-icons": "1.2.107"
   },
   "packageManager": "pnpm@12.29.0"
 }
